@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#container {
+    margin: 0 auto;
+    max-width: 1280px;
+    width: calc(100% - 30px);
+}
+
+body {
+    font: normal 20px arial;
+}
+
+section {
+    background: #ccc;
+    border-radius: 15px;
+    width: 500px;
+    /*height: 500px;*/
+
+    margin: auto;
+    padding: 15px;
+    box-shadow: 5px 5px 15px;
+}
+
+#dadosIdentif {
+    margin: 5px;
+}
+
+legend {
+    margin-bottom: 10px;
+}
+
+label {
+    margin: 10px;
+    padding: 10px;
+}
+
+input#btnAdd {
+    display: block;
+    margin: 20px auto;
+}
+
+#btnAdd {
+    cursor: pointer;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+#btnAdd:hover {
+    background-color: rgba(204, 106, 106, 0.596);
+}
+
+#btnFinalizar {
+    display: block;
+    margin: 0 auto;
+    cursor: pointer;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+#btnFinalizar:hover {
+    background-color: rgba(204, 106, 106, 0.596);
+}
+
+#logo {
+    margin: 0 auto;
+    padding: 10px;
+}
+
+
+header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding: 20px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+    font-style: italic;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: smaller;
+
+}

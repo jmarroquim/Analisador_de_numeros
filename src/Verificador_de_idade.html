@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Verificador de Idade</title>
+    <meta charset="utf-8">
+    <link rel="stylesheet" href="/src/CSS/main.css">
+</head>
+
+<body>
+    <div id="container">
+        <header>
+            <h1> Verificador de Idade</h1>
+        </header>
+
+        <main>
+            <section>
+                <div id="dadosIdentif">
+                    <fieldset>
+                        <legend> Preencha os dados abaixo:</legend>
+                        <label for="num">Numero(entre 1 a 100):</label>
+                        <input type="number" name="num" id="num">
+
+                        <input type="button" id="btnAdd" value="Adicionar" onclick="numero()">
+
+                        <div id="logo">
+                            <select name="area" id="area" size="10">
+                                <option>Aqui vai aparecer o resultado</option>
+                            </select><br>
+
+                        </div>
+                        <br>
+
+                        <button id="btnFinalizar" onclick="finalizar()">Finalizar</button>
+
+                        <div id="resultado"> Aqui vai aparecer depois de Finalizado</div>
+                    </fieldset>
+                </div>
+            </section>
+        </main>
+
+
+        <script src="/src/JS/main.js"></script>
+</body>
+
+<footer>
+    <p> &copy; Joel Marroquim </p>
+</footer>
+</div>
+
+</html>
